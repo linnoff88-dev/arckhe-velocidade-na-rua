@@ -1,6 +1,6 @@
 # Velocidade na Rua
 
-[![Velocidade na Rua: measure how fast cars travel on your street using video](guia/assets/banner-en.jpg)](https://inematds.github.io/velocidade-na-rua/guia/en/)
+[![Velocidade na Rua: measure how fast cars travel on your street using video](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-velocidade-na-rua/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Velocidade na Rua is a free program that shows how fast each car was traveling, 
 
 ## 📖 User guide
 
-Complete guide in plain language: **https://inematds.github.io/velocidade-na-rua/guia/en/**
+Complete guide in plain language: **https://linnoff88-dev.github.io/arckhe-velocidade-na-rua/guia/en/**
 
 Build it from scratch: [PLAYBOOK.en.md](PLAYBOOK.en.md)
 
@@ -21,7 +21,7 @@ Videos: [Measure speeds on your street](https://www.youtube.com/watch?v=1otUoY3i
 Open Claude Code or Codex in one of your folders and paste:
 
 ```text
-Read the repository at https://github.com/inematds/velocidade-na-rua (start with the README). Explain in plain language what it measures, how it does it, and what it can’t guarantee. Don’t install anything until I say yes. Once I say yes, download the project into one of my folders, install its requirements, run the tests, generate the simulated street, and show me the video with the measured speeds alongside the true speeds. If I ask, also count how many vehicles pass in each direction and what size they are, and open the report. Then help me with my own video, one step at a time. Check that the camera is stationary, tell me which two points on the ground to mark, ask me for the distance I measured with a tape measure and how far off that measurement might be, and only then measure the speeds. If I haven’t measured the distance, don’t guess. Tell me that the result is only an estimate. At the end, explain which cars were above the limit, which were within it, and which were uncertain, and what I can and can’t conclude from that.
+Read the repository at https://github.com/linnoff88-dev/arckhe-velocidade-na-rua (start with the README). Explain in plain language what it measures, how it does it, and what it can’t guarantee. Don’t install anything until I say yes. Once I say yes, download the project into one of my folders, install its requirements, run the tests, generate the simulated street, and show me the video with the measured speeds alongside the true speeds. If I ask, also count how many vehicles pass in each direction and what size they are, and open the report. Then help me with my own video, one step at a time. Check that the camera is stationary, tell me which two points on the ground to mark, ask me for the distance I measured with a tape measure and how far off that measurement might be, and only then measure the speeds. If I haven’t measured the distance, don’t guess. Tell me that the result is only an estimate. At the end, explain which cars were above the limit, which were within it, and which were uncertain, and what I can and can’t conclude from that.
 ```
 
 ## What it doesn’t do
@@ -45,7 +45,7 @@ Read the repository at https://github.com/inematds/velocidade-na-rua (start with
 - `numpy` and `opencv-python-headless`. **No AI models are downloaded or used.** Cost: zero.
 
 ```bash
-git clone https://github.com/inematds/velocidade-na-rua.git
+git clone https://github.com/linnoff88-dev/arckhe-velocidade-na-rua.git
 cd velocidade-na-rua
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt

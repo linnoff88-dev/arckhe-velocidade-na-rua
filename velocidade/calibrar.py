@@ -10,7 +10,7 @@ import cv2
 
 PAGINA = """<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>Calibrar: Velocidade na Rua</title>
-<style>body{font:16px system-ui;background:#0c0c10;color:#e9e9ee;max-width:1100px;margin:auto;padding:20px}
+<style>body{font:16px system-ui;background:#0a0a14;color:#e8e6e0;max-width:1100px;margin:auto;padding:20px}
 canvas{width:100%;border-radius:12px;cursor:crosshair}input{width:8em;padding:8px;font:inherit}label{display:inline-block;margin:10px 18px 10px 0}
 button{background:#FACC15;color:#1a1206;border:0;border-radius:10px;padding:10px 18px;font:600 16px system-ui;margin-right:8px}
 #m{min-height:1.5em;color:#FACC15}</style>

@@ -1,6 +1,6 @@
 # Velocidade na Rua
 
-[![Velocidade na Rua: meça os carros da sua rua com um vídeo](guia/assets/banner.jpg)](https://inematds.github.io/velocidade-na-rua/guia/)
+[![Velocidade na Rua: meça os carros da sua rua com um vídeo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-velocidade-na-rua/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,7 +15,7 @@ oficial e não serve para multa.
 
 ## 📖 Guia de uso
 
-Guia completo, sem nada técnico: **https://inematds.github.io/velocidade-na-rua/guia/**
+Guia completo, sem nada técnico: **https://linnoff88-dev.github.io/arckhe-velocidade-na-rua/guia/**
 
 Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
 
@@ -26,7 +26,7 @@ Vídeos: [Meça a sua rua](https://www.youtube.com/watch?v=1otUoY3iDqI) · [84 o
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/velocidade-na-rua (comece pelo README). Me explique em linguagem simples o que ele mede, como, e o que ele não garante. Não instale nada antes do meu sim. Com o meu sim: baixe o projeto numa pasta minha, instale o que ele pede, rode os testes, gere a rua simulada e me mostre o vídeo com as velocidades ao lado das velocidades verdadeiras. Se eu quiser, conte também quantos passam em cada sentido e de que porte, e abra o relatório. Depois me ajude com o meu vídeo, um passo de cada vez: confira se a câmera está parada, me diga quais dois pontos do chão marcar, me pergunte a distância que eu medi com trena e quanto essa medida pode errar, e só então meça. Se eu não tiver medido a distância, não chute: me avise que o resultado é só uma estimativa. No fim, me explique quais carros ficaram acima, dentro ou incertos, e o que eu posso e o que eu não posso afirmar com isso.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-velocidade-na-rua (comece pelo README). Me explique em linguagem simples o que ele mede, como, e o que ele não garante. Não instale nada antes do meu sim. Com o meu sim: baixe o projeto numa pasta minha, instale o que ele pede, rode os testes, gere a rua simulada e me mostre o vídeo com as velocidades ao lado das velocidades verdadeiras. Se eu quiser, conte também quantos passam em cada sentido e de que porte, e abra o relatório. Depois me ajude com o meu vídeo, um passo de cada vez: confira se a câmera está parada, me diga quais dois pontos do chão marcar, me pergunte a distância que eu medi com trena e quanto essa medida pode errar, e só então meça. Se eu não tiver medido a distância, não chute: me avise que o resultado é só uma estimativa. No fim, me explique quais carros ficaram acima, dentro ou incertos, e o que eu posso e o que eu não posso afirmar com isso.
 ```
 
 ## O que ele não faz
@@ -53,7 +53,7 @@ apague o vídeo e não publique imagem com placa legível. Isto é um cuidado ge
 - `numpy` e `opencv-python-headless`. **Nenhum modelo de IA é baixado ou usado.** Custo: zero.
 
 ```bash
-git clone https://github.com/inematds/velocidade-na-rua.git
+git clone https://github.com/linnoff88-dev/arckhe-velocidade-na-rua.git
 cd velocidade-na-rua
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt

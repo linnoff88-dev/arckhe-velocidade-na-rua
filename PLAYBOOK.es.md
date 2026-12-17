@@ -1,6 +1,6 @@
 # PLAYBOOK: Velocidade na Rua, de la carpeta vacía al medidor validado
 
-Guía (qué es y para quién): https://inematds.github.io/velocidade-na-rua/guia/es/ · Proyecto listo: https://github.com/inematds/velocidade-na-rua
+Guía (qué es y para quién): https://linnoff88-dev.github.io/arckhe-velocidade-na-rua/guia/es/ · Proyecto listo: https://github.com/linnoff88-dev/arckhe-velocidade-na-rua
 
 ## 1. Qué vas a construir
 

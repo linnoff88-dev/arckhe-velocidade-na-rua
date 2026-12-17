@@ -145,7 +145,7 @@ def gravar(eventos, intervalos, pasta):
 RELATORIO = """<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Contagem de veículos</title>
 <style>
-body{margin:0;background:#0c0c10;color:#eee;font:15px/1.5 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:24px}
+body{margin:0;background:#0a0a14;color:#eee;font:15px/1.5 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:24px}
 h1{font-family:Sora,system-ui;margin:.2em 0}h1 b{color:#FACC15}.aviso{color:#aaa;font-size:13px}
 .tot{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}.tot div{background:#17171d;border-radius:10px;padding:12px 18px;min-width:110px}
 .tot strong{display:block;font-size:28px;color:#FACC15}select{background:#17171d;color:#eee;border:1px solid #333;border-radius:6px;padding:6px;margin-right:8px}

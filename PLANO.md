@@ -1,7 +1,7 @@
 # Plano: Velocidade na Rua
 
 **Pedido (Nei, 16/12/2026):** "um projeto que mede velocidade de trânsito olha esse projeto e planeje sobre ele construiu um
-publique no portal publique no inema.vibe lives1e lives4"
+publique no portal publique no arckhe.vibe lives1e lives4"
 
 ## O que vamos construir
 Um programa que recebe um vídeo de câmera parada e devolve a velocidade de cada carro, **com a margem de erro ao lado**.
@@ -21,7 +21,7 @@ Duas linhas no chão, a distância real entre elas medida com trena, e o tempo q
 2. Simulador com câmera em perspectiva e gabarito.
 3. Testes: erro dentro da margem; distância errada dá resultado errado na mesma proporção.
 4. Vídeo real de licença livre, rotulado como estimativa.
-5. README, playbook e guia em PT/EN/ES; portal, INEMA.VIBE e dois Shorts diferentes.
+5. README, playbook e guia em PT/EN/ES; portal, ARCKHÉ AI.VIBE e dois Shorts diferentes.
 
 ## Fora do plano
 Multa, leitura de placa, identificação de pessoa, radar homologado.

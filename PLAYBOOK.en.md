@@ -1,6 +1,6 @@
 # PLAYBOOK: Velocidade na Rua, from an empty folder to a proven speed meter
 
-Guide (what it is and who it’s for): https://inematds.github.io/velocidade-na-rua/guia/en/ · Finished project: https://github.com/inematds/velocidade-na-rua
+Guide (what it is and who it’s for): https://linnoff88-dev.github.io/arckhe-velocidade-na-rua/guia/en/ · Finished project: https://github.com/linnoff88-dev/arckhe-velocidade-na-rua
 
 ## 1. What you’ll build
 
